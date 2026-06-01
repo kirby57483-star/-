@@ -157,4 +157,4 @@ def keep_alive():
 keep_alive()
 
 # 여기에 발급받은 실제 봇 토큰을 넣어주세요!
-bot.run('discord_toke')
+bot.run('DISCORD_TOKEN')
